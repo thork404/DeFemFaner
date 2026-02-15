@@ -1,0 +1,35 @@
+body {text-align: center;}
+
+
+hr {background-color: black;
+border: none;
+height: 2px;}
+
+
+.dyr {background-color: rgb(240, 240, 240);
+display:inline-block;
+padding: 1rem;
+border-radius: 10px;
+margin-bottom: 1rem;}
+
+
+a {color: black;}
+.dyr :hover {transform: scale(1.09);
+transition: transform 0.3s;
+border-radius: 10px;}
+
+
+.dyr img {border-radius: 10px;}
+
+
+.grundstoffer {background-color: rgb(240, 240, 240);
+display: block;
+max-width: 300px;
+border-radius: 10px;
+padding: 1rem;
+margin: auto;}
+
+
+.grundstoffer :hover {transform: scale(1.09);
+transition: transform 0.3s;
+border-radius: 10px;}

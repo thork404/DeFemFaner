@@ -1,0 +1,32 @@
+body {
+    text-align: center;
+    background-color: rgb(143, 170, 143);
+    color: rgb(139, 94, 60)
+}
+
+.Faktaboks {
+    background-color: rgb(160, 170, 160);
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 20px;
+    text-align: left;
+    margin: auto;
+    max-width: 400px;
+}
+
+.Galleri img:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s;
+}
+  
+hr {
+    background-color: rgb(58, 110, 92);
+    height: 1px;
+    border: none;
+}
+
+@media (max-width: 600px) {
+  .Gråspurv {
+    width: 60%;
+  }
+}

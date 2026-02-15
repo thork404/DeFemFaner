@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+    background-color:rgba(237, 246, 250, 1);
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 4px;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+    background-color:rgba(250, 250, 255, 1)
+}
+
+img:hover {
+    transform: scale(1.06);
+    transition: transform 0.3s;
+}
+
+.Faktaboks {
+    background-color:rgba(250, 250, 255, 1);
+    padding: 1rem;
+    display: inline-block;
+    border-radius: 10px;
+    text-align: left;
+}
+
+address {
+    text-align: left;
+}
